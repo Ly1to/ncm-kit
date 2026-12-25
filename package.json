@@ -1,0 +1,30 @@
+{
+  "name": "ncm-kit",
+  "version": "0.1.0",
+  "description": "Decrypt NetEase Cloud Music .ncm files to .mp3 without re-encoding, with embedded cover art.",
+  "type": "module",
+  "bin": {
+    "ncm-kit": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ncm",
+    "netease",
+    "music",
+    "decrypt",
+    "mp3",
+    "ncmdump"
+  ],
+  "license": "MIT"
+}
