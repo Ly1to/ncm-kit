@@ -1,0 +1,26 @@
+# Raw encrypted audio (NCM)
+input/*.ncm
+
+# Decrypted artifacts
+output/*
+!output/.gitkeep
+
+# Local decryption notes (untracked by design)
+DECRYPTION.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
