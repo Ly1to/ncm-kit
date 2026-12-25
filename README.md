@@ -31,3 +31,7 @@ python3 src/ncmdump.py "path/to/song.ncm" -o output/
 ```
 
 Each `.ncm` produces `<name>.mp3` in the output directory with ID3 cover art (`attached_pic`) and title/artist tags.
+
+## 📄 License
+
+[MIT](LICENSE)
